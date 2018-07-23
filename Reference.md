@@ -1,0 +1,1 @@
+[How to Uglify and Transpile ECMA6 JavaScript with a Maven WAR Build](https://mabboud.net/how-to-uglify-and-transpile-ecma6-javascript-with-a-maven-war-build/)
