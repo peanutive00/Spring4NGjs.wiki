@@ -13,3 +13,5 @@
 [Angular Material Tutorial](https://www.tutorialspoint.com/angular_material/)
 
 [AngularJS Material](https://material.angularjs.org/latest/)
+
+[ocLazyLoad](https://oclazyload.readme.io/docs)
