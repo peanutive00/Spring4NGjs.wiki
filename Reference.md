@@ -15,3 +15,5 @@
 [AngularJS Material](https://material.angularjs.org/latest/)
 
 [ocLazyLoad](https://oclazyload.readme.io/docs)
+
+[spring-mvc-4-restful-web-service-crud-example](https://github.com/javabycode/spring-mvc-4-restful-web-service-crud-example)
